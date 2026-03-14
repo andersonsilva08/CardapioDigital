@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🍽️ Restaurante Digital</div>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+
+            <h2>Cadastrar Prato</h2>
+
+            <form id="formPrato">
+
+                <input type="hidden" id="idPrato">
+
+                <label>Nome do prato</label>
+                <input type="text" id="nome" required>
+
+                <label>Preço</label>
+                <input type="tel" id="preco" placeholder="0,00" required>
+
+                <label>Categoria</label>
+                <select id="categoria">
+                    <option value="massa">Massa</option>
+                    <option value="hamburguer">Hamburguer</option>
+                    <option value="pizza">Pizza</option>
+                    <option value="frutos do mar">Frutos do Mar</option>
+                    <option value="sobremesa">Sobremesa</option>
+                </select>
+
+                <label>Ingredientes</label>
+                <textarea id="ingredientes"></textarea>
+
+                <button type="submit">Salvar Prato</button>
+
+            </form>
+
+        </section>
+
+        <section class="cardapio">
+
+            <h2>Cardápio</h2>
+
+            <div class="filtros">
+
+                <input type="text" id="busca" placeholder="Buscar prato...">
+
+                <select id="filtroCategoria">
+                    <option value="">Todas categorias</option>
+                    <option value="massa">Massa</option>
+                    <option value="hamburguer">Hamburguer</option>
+                    <option value="pizza">Pizza</option>
+                    <option value="frutos do mar">Frutos do Mar</option>
+                    <option value="sobremesa">Sobremesa</option>
+                </select>
+
+            </div>
+
+            <div id="listaPratos" class="grid"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

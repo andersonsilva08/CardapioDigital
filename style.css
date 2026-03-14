@@ -1,0 +1,125 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    background: #f5efe6;
+}
+
+header {
+    background: #e6d5b8;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #5c4b37;
+}
+
+main {
+    display: flex;
+    height: calc(100vh - 80px);
+}
+
+.form-section {
+    width: 30%;
+    padding: 20px;
+    background: #f1e4d3;
+    position: sticky;
+    top: 0;
+    border-right: 1px solid #d8c8b0;
+}
+
+.cardapio {
+    width: 70%;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select,
+textarea {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #cbb89d;
+}
+
+button {
+    padding: 10px;
+    background: #d6c2a3;
+    border: none;
+    color: #4b3d2a;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #cbb395;
+}
+
+.filtros {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fffaf3;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.preco {
+    color: #7a5c3a;
+    font-weight: bold;
+}
+
+.acoes {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-remover {
+    background: #e0c7a5;
+}
+
+.btn-editar {
+    background: #d6c2a3;
+}
+
+@media(max-width:900px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    .form-section {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .cardapio {
+        width: 100%;
+    }
+
+}
